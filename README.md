@@ -48,3 +48,9 @@ python3 -m http.server 8000
 ## Author
 
 Built by **[Mohd Imtiaz Karim](https://imtiazkarim.com)**, Direct Channel Manager at Robi Axiata, as part of my move into business analytics. More of my work is on my [GitHub profile](https://github.com/imtiaz99000).
+
+## License
+
+© 2026 Mohd Imtiaz Karim. All rights reserved.
+
+This code is shared publicly so you can see how it works and use the live tool. It is not open source: please do not copy, modify, redistribute or use it in your own projects without written permission. The third-party libraries it uses keep their own licenses.
